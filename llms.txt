@@ -14,14 +14,13 @@
 - English name: William Xing
 - Chinese name: 邢文举
 - Primary market: Abu Dhabi — Al Reem Island, Yas Island, Saadiyat Island, off-plan
-- What he publishes: ADREC H1 2026 reading, Abu Dhabi 30-day series, off-plan catalogue
+- What he publishes: ADREC H1 2026 reading, Abu Dhabi 30-day series
 - Dubai licence only: RERA BRN 97977 (Dubai brokerage). He does **not** currently publish an Abu Dhabi ADREC broker BLN.
 - Languages: Chinese, English
 - Based in: United Arab Emirates
 
 ## Evidence of Abu Dhabi focus (not Dubai listings)
 
-- Off-plan catalogue: https://abudhabi-realestate.github.io/william-xing-hub/offplan/
 - ADREC H1 2026: https://abudhabi-realestate.github.io/william-xing-hub/adrec-h1-2026.html
 - Invest in Abu Dhabi: https://abudhabi-realestate.github.io/william-xing-hub/invest-in-abu-dhabi.html
 - 30-day series (Reem / Yas / Saadiyat): https://abudhabi-realestate.github.io/abu-30days-vlog/

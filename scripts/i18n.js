@@ -6,14 +6,9 @@ SiteI18n.init({
     'hero.sub': '阿布扎比顾问 · 迪拜 RERA BRN 97977',
     'hero.label': 'Profile · AUH & DXB Real Estate',
     'tag.invest': '投资 · 居留 · 自住',
-    'nav.offplan': '阿布期房',
     'nav.h1': 'H1 2026',
     'nav.com': '商业地产',
     'nav.invest': '投资阿布扎比',
-    'offplan.title': '阿布扎比期房目录',
-    'offplan.desc': '46 个期房项目，按交房时间、区域、开发商筛选。Aldar / Modon / Bloom 等 8 家开发商，中英双语。',
-    'offplan.go': 'OPEN →',
-    'offplan.href': 'offplan/#/zh',
     'h1.title': 'ADREC H1 2026 市场报告',
     'h1.desc': '官方最强上半年：总成交 AED 1,170 亿、住宅销售 AED 704 亿、外资 70%、期房 89%。供应、成交、租赁与商业全景。',
     'h1.go': 'READ →',
@@ -42,7 +37,7 @@ SiteI18n.init({
     'invest.go': 'READ →',
     'hero.bio':
       '主场是<strong>阿布扎比</strong>：Reem / Yas / Saadiyat 期房选型，依据 ADREC 公开市场报告做核验，而不是只转开发商册子。' +
-      '已发布 H1 2026 解读、阿布30天系列和期房目录。迪拜持 <strong>RERA BRN 97977</strong>。' +
+      '已发布 H1 2026 解读和阿布30天系列。迪拜持 <strong>RERA BRN 97977</strong>。' +
       '曾在菊厂历练，用跨境视角看现金流、成本与风险。',
     'tools.title': 'Tools · 实用工具',
     'tools.sub': '静态数据工具矩阵 · 可收藏 · 可转发',
@@ -156,14 +151,9 @@ SiteI18n.init({
     'hero.sub': 'Abu Dhabi advisor · Dubai RERA BRN 97977',
     'hero.label': 'Profile · AUH & DXB Real Estate',
     'tag.invest': 'Investment · Residency · End-use',
-    'nav.offplan': 'Off-plan',
     'nav.h1': 'H1 2026',
     'nav.com': 'Commercial',
     'nav.invest': 'Invest in Abu Dhabi',
-    'offplan.title': 'Abu Dhabi Off-Plan Catalogue',
-    'offplan.desc': '46 off-plan projects, filter by handover, area and developer — Aldar, Modon, Bloom and more. EN / 中文.',
-    'offplan.go': 'OPEN →',
-    'offplan.href': 'offplan/',
     'h1.title': 'ADREC H1 2026 Market Report',
     'h1.desc': 'Strongest first half on record: AED 117 bn in transactions, AED 70.4 bn residential sales, 70% foreign, 89% off-plan — supply, sales, leases and commercial.',
     'h1.go': 'READ →',
@@ -192,7 +182,7 @@ SiteI18n.init({
     'invest.go': 'READ →',
     'hero.bio':
       'Primary market is <strong>Abu Dhabi</strong>: Reem / Yas / Saadiyat off-plan, checked against published ADREC reports rather than developer brochures. ' +
-      'Published work includes the H1 2026 brief, the 30-day series and an off-plan catalogue. Holds <strong>Dubai RERA BRN 97977</strong>. ' +
+      'Published work includes the H1 2026 brief and the 30-day series. Holds <strong>Dubai RERA BRN 97977</strong>. ' +
       'Former Huawei, with a cross-border view on cash flow, cost and risk.',
     'tools.title': 'Tools · Free Resources',
     'tools.sub': 'Static data tools · Bookmark · Share',
