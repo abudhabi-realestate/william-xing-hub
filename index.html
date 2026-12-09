@@ -346,47 +346,6 @@
       background: rgba(184, 149, 106, 0.06);
     }
 
-    .quick-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 1.25rem;
-    }
-    @media (max-width: 720px) { .quick-strip { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 400px) { .quick-strip { grid-template-columns: 1fr; } }
-    .quick-card {
-      padding: 0.95rem 1rem;
-      text-decoration: none;
-      color: inherit;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      transition: border-color 0.2s, background 0.2s;
-    }
-    .quick-card:any-link { color: inherit; }
-    .quick-card:hover {
-      border-color: var(--border-strong);
-      background: var(--surface-hover);
-    }
-    .quick-icon {
-      font-family: "SF Mono", "Consolas", monospace;
-      font-size: 0.58rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-    }
-    .quick-title {
-      font-family: var(--serif);
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .quick-desc {
-      font-size: 0.68rem;
-      color: var(--muted);
-      line-height: 1.45;
-    }
-
     .fold-block--blog { border-left: 2px solid var(--gold); }
 
     .section-head {
@@ -950,23 +909,14 @@
     </div>
   </section>
 
-  <section class="quick-strip" aria-label="Quick links">
-    <a class="quick-card glass-panel" href="https://abudhabi-realestate.github.io/abu-30days-vlog/articles/day-1.html" data-i18n-href="quick.invest.href" target="_blank" rel="noopener">
-      <span class="quick-icon">MAP</span>
-      <span class="quick-title" data-i18n="quick.invest.title">投资选型</span>
-      <span class="quick-desc" data-i18n="quick.invest.desc">阿布30天 · 从地图到三岛</span>
-    </a>
-    <a class="quick-card glass-panel" href="golden-visa-guide.html">
-      <span class="quick-icon">GV</span>
-      <span class="quick-title" data-i18n="quick.visa.title">黄金签证</span>
-      <span class="quick-desc" data-i18n="quick.visa.desc">门槛 · 材料 · 政府规费</span>
-    </a>
-    <a class="quick-card glass-panel" href="dubai-crs-faq.html">
-      <span class="quick-icon">CRS</span>
-      <span class="quick-title" data-i18n="quick.compliance.title">合规阅读</span>
-      <span class="quick-desc" data-i18n="quick.compliance.desc">CRS · TRC · 开户误区</span>
-    </a>
-  </section>
+  <a class="vlog-card glass-panel featured-hub" href="invest-in-abu-dhabi.html" style="margin-bottom: 1.25rem;">
+    <span class="vlog-icon">INVEST</span>
+    <div class="vlog-body">
+      <h3 data-i18n="invest.title">投资阿布扎比 · 数据全景</h3>
+      <p data-i18n="invest.desc">ADREC 2026 Q1 官方数据、六大投资优势、五城税负与收益率对比、Vision 2030 重点板块 — 一页讲清楚。</p>
+    </div>
+    <span class="vlog-go" data-i18n="invest.go">READ →</span>
+  </a>
 
   <details class="fold-block glass-panel" id="section-reports">
     <summary class="fold-trigger">
@@ -1004,15 +954,6 @@
       </a>
     </div>
   </details>
-
-  <a class="vlog-card glass-panel featured-hub" href="invest-in-abu-dhabi.html" style="margin-bottom: 1.25rem;">
-    <span class="vlog-icon">INVEST</span>
-    <div class="vlog-body">
-      <h3 data-i18n="invest.title">投资阿布扎比 · 数据全景</h3>
-      <p data-i18n="invest.desc">ADREC 2026 Q1 官方数据、六大投资优势、五城税负与收益率对比、Vision 2030 重点板块 — 一页讲清楚。</p>
-    </div>
-    <span class="vlog-go" data-i18n="invest.go">READ →</span>
-  </a>
 
   <details class="fold-block fold-block--blog glass-panel" id="section-blog">
     <summary class="fold-trigger">
@@ -1243,7 +1184,7 @@
 </div>
 
 <script src="scripts/site-i18n-core.js?v=5"></script>
-<script src="scripts/i18n.js?v=17"></script>
+<script src="scripts/i18n.js?v=18"></script>
 <script>
 (function () {
   document.querySelectorAll('.site-nav a[href^="#"]').forEach(function (link) {
