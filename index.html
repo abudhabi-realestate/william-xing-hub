@@ -346,74 +346,6 @@
       background: rgba(184, 149, 106, 0.06);
     }
 
-    .market-pulse {
-      padding: 1.75rem 2rem;
-      margin-bottom: 1.25rem;
-    }
-    .market-pulse-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.35rem;
-      flex-wrap: wrap;
-    }
-    .market-pulse-head h2 {
-      font-family: var(--serif);
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-      letter-spacing: 0.06em;
-    }
-    .market-pulse-head span {
-      font-family: "SF Mono", "Consolas", monospace;
-      font-size: 0.62rem;
-      color: var(--muted);
-      letter-spacing: 0.08em;
-    }
-    .stat-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
-    }
-    @media (max-width: 720px) {
-      .stat-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    .stat-cell {
-      background: var(--bg-elevated);
-      padding: 1.1rem 1rem;
-    }
-    .stat-cell .label {
-      font-family: "SF Mono", "Consolas", monospace;
-      font-size: 0.58rem;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 0.45rem;
-      text-transform: uppercase;
-    }
-    .stat-cell .value {
-      font-family: var(--serif);
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      letter-spacing: 0.02em;
-    }
-    .stat-cell .note {
-      font-size: 0.68rem;
-      color: var(--muted);
-      margin-top: 0.35rem;
-      line-height: 1.4;
-    }
-    .market-pulse-foot {
-      margin-top: 0.85rem;
-      font-size: 0.65rem;
-      color: var(--muted);
-      font-family: "SF Mono", "Consolas", monospace;
-      letter-spacing: 0.04em;
-    }
-
     .quick-strip {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -1075,36 +1007,6 @@
     </div>
     <span class="vlog-go" data-i18n="invest.go">READ →</span>
   </a>
-
-  <section class="market-pulse glass-panel" aria-label="Market snapshot">
-    <div class="market-pulse-head">
-      <h2 data-i18n="snapshot.title">阿布扎比市场快照</h2>
-      <span data-i18n="snapshot.source">ADREC 2025 · 区域均值</span>
-    </div>
-    <div class="stat-grid">
-      <div class="stat-cell">
-        <div class="label" data-i18n="snapshot.s1.label">Reem 公寓均价</div>
-        <div class="value">~15,000</div>
-        <div class="note" data-i18n="snapshot.s1.note">AED/m² · 流动性锚</div>
-      </div>
-      <div class="stat-cell">
-        <div class="label" data-i18n="snapshot.s2.label">Yas 公寓均价</div>
-        <div class="value">~19,000</div>
-        <div class="note" data-i18n="snapshot.s2.note">AED/m² · 完整社区</div>
-      </div>
-      <div class="stat-cell">
-        <div class="label" data-i18n="snapshot.s3.label">Saadiyat 公寓均价</div>
-        <div class="value">~32,000</div>
-        <div class="note" data-i18n="snapshot.s3.note">AED/m² · 文化顶奢</div>
-      </div>
-      <div class="stat-cell">
-        <div class="label" data-i18n="snapshot.s4.label">三岛公寓成交</div>
-        <div class="value">~72%</div>
-        <div class="note" data-i18n="snapshot.s4.note">首都圈占比</div>
-      </div>
-    </div>
-    <p class="market-pulse-foot" data-i18n="snapshot.disclaimer">结构性数据 · 因项目而异 · 不构成投资建议</p>
-  </section>
 
   <details class="fold-block fold-block--blog glass-panel" id="section-blog" open>
     <summary class="fold-trigger">
