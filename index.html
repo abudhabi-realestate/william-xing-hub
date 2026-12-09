@@ -106,27 +106,9 @@
       margin-left: auto;
       font-size: 0.84rem;
     }
-    .site-nav {
-      display: flex;
-      align-items: center;
-      gap: 0.35rem 1.25rem;
-      flex-wrap: wrap;
-    }
-    .site-nav a:any-link {
-      font-family: var(--serif);
-      font-size: 0.88rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s;
-      padding: 4px 0;
-    }
-    .site-nav a:hover { color: var(--gold-bright); }
     @media (max-width: 640px) {
       .site-brand-inner { justify-content: center; }
       .site-brand-meta { margin-left: 0; width: 100%; justify-content: center; }
-      .site-nav { justify-content: center; }
     }
 
     .lang-switch {
@@ -861,14 +843,6 @@
   <div class="site-brand-inner">
     <span class="site-name">WilliamXing</span>
     <div class="site-brand-meta">
-      <nav class="site-nav" aria-label="Page sections">
-        <a href="#section-reports" data-i18n="nav.reports">阿联酋市场报告</a>
-        <a href="invest-in-abu-dhabi.html" data-i18n="nav.invest">投资阿布扎比</a>
-        <a href="#section-blog" data-i18n="nav.abu30">阿布30天</a>
-        <a href="#section-guides" data-i18n="nav.compliance">合规</a>
-        <a href="#section-golden" data-i18n="nav.golden">黄金签证</a>
-        <a href="#section-tools" data-i18n="nav.tools">工具</a>
-      </nav>
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" class="lang-btn active" data-lang="zh">中</button>
         <button type="button" class="lang-btn" data-lang="en">EN</button>
@@ -1184,18 +1158,8 @@
 </div>
 
 <script src="scripts/site-i18n-core.js?v=5"></script>
-<script src="scripts/i18n.js?v=18"></script>
+<script src="scripts/i18n.js?v=19"></script>
 <script>
-(function () {
-  document.querySelectorAll('.site-nav a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      var id = link.getAttribute('href').slice(1);
-      var target = document.getElementById(id);
-      if (target && target.tagName === 'DETAILS') target.open = true;
-    });
-  });
-})();
-
 (function () {
   const wechatBtn = document.getElementById('copy-wechat');
   if (wechatBtn) {
