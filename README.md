@@ -1,6 +1,6 @@
 # 邢文举 · William Xing 工具导航页
 
-个人主页 + 合规阅读 + 四个 GitHub Pages 工具入口。
+个人主页 + 合规阅读 + GitHub Pages 工具入口。
 
 **在线访问：** https://abudhabi-realestate.github.io/william-xing-hub/
 
@@ -17,8 +17,6 @@
 | 黄金签证-常见问题 | https://abudhabi-realestate.github.io/william-xing-hub/golden-visa-guide.html |
 | 黄金签证-材料与流程 | https://abudhabi-realestate.github.io/william-xing-hub/golden-visa-materials.html |
 | 阿布 vs 迪拜黄金签证 | https://abudhabi-realestate.github.io/william-xing-hub/golden-visa-abu-dubai.html |
-| 阿布扎比数据报告 | https://abudhabi-realestate.github.io/abu-market-report/ |
-| 买房成本计算器 | https://abudhabi-realestate.github.io/uae-buy-cost-calculator/ |
 | 租金回报率计算器 | https://abudhabi-realestate.github.io/uae-rental-yield-calculator/ |
 | 迪拜选校助手 | https://abudhabi-realestate.github.io/dubai-school-picker/ |
 

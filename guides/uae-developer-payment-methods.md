@@ -259,7 +259,6 @@ DARI 登记认的是 **SPA + 规费**；付款凭证是 **履约证明**。金�
 | 全流程（SPA → DARI → Escrow → Title Deed） | 阿布 30 天 · Day 11 |
 | 为什么默认押期房 | Day 12 |
 | 开发商 / launch 筛选 | Day 13（源稿，待发布） |
-| 一次性费用估算 | [买房成本计算器](https://abudhabi-realestate.github.io/uae-buy-cost-calculator/) |
 
 ---
 

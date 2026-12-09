@@ -90,7 +90,6 @@ A more accurate description is **“buy property + meet conditions → long-term
 - **Abu Dhabi property framework:** [Abu Dhabi Real Estate 30-Day Blog](https://abudhabi-realestate.github.io/abu-30days-vlog/) — map orientation, three-island selection, rent benchmarks  
 - **Documents & process:** [Golden Visa — Documents & Process](./golden-visa-materials.html) — checklist, application steps, government fees  
 - **Tax & CRS:** [Dubai CRS · Tax Compliance — 30 Questions](../dubai-crs-faq.html) — Golden Visa, TRC, banking, and CRS  
-- **Purchase costs:** [Property Cost Calculator](https://abudhabi-realestate.github.io/uae-buy-cost-calculator/) — transfer fees, off-plan payment schedule estimates  
 
 ---
 
